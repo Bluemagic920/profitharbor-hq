@@ -1,0 +1,8 @@
+{
+  "site": "ProfitHarbor HQ",
+  "domain": "profitharborhq.com",
+  "component": "public-static-landing-page",
+  "status": "ok",
+  "version": "1.0.0",
+  "scope": "Static website availability only; not outreach, mail delivery, DNS, or application health."
+}
